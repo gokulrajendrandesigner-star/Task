@@ -1,0 +1,98 @@
+.header{
+    height: 60px;
+    display: flex;
+    justify-content: space-between;
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1;   
+    background-color: white; 
+}
+
+.left-section{
+    width: 200px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    vertical-align: bottom;
+}
+
+
+.hamburger , .youtubeimage{
+    width: 30px;
+    margin-left: 15px;
+}
+
+.logotext{
+    font-weight: bolder;
+    margin-left: 4px;
+    font-size: 18px;
+    vertical-align: bottom;
+    padding-top: 5px;
+}
+
+.middle-section{
+    flex: 1;
+    margin-left: 100px;
+    margin-right: 100px;
+    display: flex;
+    align-items: center;
+}
+
+.toolkit{
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.tooltip{
+    position: absolute;
+    font-size: 18px;
+    bottom: -50px;
+    opacity: 0;
+}
+
+.toolkit:hover .tooltip{
+    opacity: 1;
+    pointer-events: none;
+}
+
+.searchbox{
+    height: 6px;
+    flex: 1;
+    font-size: 16px;
+    padding: 16px;
+    border-radius: 25px 0px 0px 25px ;
+    align-items: center;
+    border-color: rgba(211, 211, 211, 0.937);
+    border-style: solid;
+
+}
+
+.sbutton{
+    border-radius: 0 20px 20px 0;
+    height: 42px;
+    width: 80px;
+    border-style: solid;
+    margin-left: -2px;
+    border-color: rgba(227, 227, 227, 0.84);
+    border-style: solid;
+
+}
+
+.shamburger{
+    margin-right: 2px;
+    margin-top: 3px;
+    width: 30px;
+
+}
+
+.right-section{
+    width: 550px;
+    background-color: rgb(205, 205, 205);
+    flex-shrink: 0;
+}

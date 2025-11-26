@@ -1,0 +1,86 @@
+
+    *{
+        font-family: Roboto;
+    }
+    .Add{
+        background-color: rgb(254, 254, 30);
+        padding: 10px 26px;
+        border-radius: 18px;
+        border: none;
+        font-size: medium;
+        cursor: pointer;
+        margin-right: 10px;
+        transition: background-color 1s, 
+        color 1s;
+    }
+    .Add:hover{
+        background-color: rgb(240, 161, 59);
+        color: aqua;
+    }
+
+    .Add:active{
+        opacity: 0.3;
+    }
+
+    .Buy{
+         background-color: rgb(254, 179, 30);
+        padding: 10px 26px;
+        border-radius: 18px;
+        border: none;
+        font-size: medium;
+        cursor: pointer;
+        margin-right: 6px;
+        transition: box-shadow 0.15s;
+    }
+    .Buy:hover{
+        box-shadow: 0PX 4px 10px rgba(0, 0 ,0, 0.15)
+
+    }
+
+
+
+    a{
+        transition: color 0.15s;
+    }
+    a:hover{
+        color: red;
+    }
+
+    img{
+        width: 300px;
+        height: 300px;
+        object-fit: cover;
+        object-position: center;
+        border-radius: 150px;
+        display: inline-block;
+    }
+
+    .inputbox{
+        padding: 10px 30px;
+        width: 500px;
+        font-size: 18px;
+        border-radius: 20px;
+        border-style: solid;
+        border-width: 1px;
+        box-shadow: 1px 1px 10px rgba(0, 0 ,0, 0.25);
+        border-color: rgba(0, 0 ,0, 0.15);
+        display: inline-block;
+        vertical-align: top;
+    }
+ 
+    .div1{
+        background-color: red;
+        height: 100px;
+        width: 100px;
+        border-radius: 50px;
+        display: inline-block;
+        vertical-align: top;
+    }
+    .dgrid{
+        display: grid;
+        grid-template-columns: 1fr 1fr 1fr 1fr;
+        column-gap: 20px;
+        row-gap: 20px;
+        height: 100px;
+        text-align: center;
+    }
